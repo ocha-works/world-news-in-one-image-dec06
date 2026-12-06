@@ -39,14 +39,15 @@ Horizon day page.
   flood relief" — Reuters, 2026-12-06 (12 killed by Russian attacks
   overnight and on Saturday).
 
-### China — Fujian tunnel fire
-- "Fire in highway tunnel in southern China kills 26" — NHK World,
-  2026-12-06; "Blaze in China road tunnel kills 26" — Dawn, 2026-12-06;
-  Xinhua via People's Daily, 2026-12-06. The fire broke out around 23:50
-  on Friday 5 December in the Jikeng tunnel (Fuding, Shenyang-Haikou
-  Expressway); the death toll of 26 and the rescue outcome were first
-  reported on Saturday 6 December. The image says only that state media
-  reported the toll on Saturday.
+### China — coast guard expels Japanese fishing boat
+- "China coast guard expels Japanese fishing boat from disputed waters,
+  says Xinhua" — Reuters, 2026-12-06: China's coast guard said on Sunday
+  it had driven away a Japanese fishing boat near the Senkaku/Diaoyu
+  islands; Kyodo reported Chinese government vessels had entered Japan's
+  territorial waters around the islands for a second consecutive day,
+  the 22nd such instance this year. (Replacement story, verified
+  2026-12-06 evening; the Fujian tunnel fire originally here was
+  removed — see Not used.)
 
 ### The Gambia
 - "Gambia Vote Closes as Barrow Seeks Third Term" — iqmia day summary,
@@ -54,11 +55,13 @@ Horizon day page.
   presidential election, incumbent Adama Barrow seeking a third term
   against six other candidates.
 
-### Science — Gaia
-- "Gaia Releases Landmark 2-Billion-Star Map and Trove of Discoveries"
-  — iqmia Global Breaking News Summary 2026-12-06: ESA's Gaia mission
-  released half of its 11-year observational dataset, mapping about
-  2 billion stars.
+### Sport — Formula 1, Abu Dhabi Grand Prix
+- Season finale raced on Sunday 6 December 2026: Max Verstappen won
+  from pole, Oscar Piastri was second and Lando Norris third — enough
+  for Norris's first world championship, 423 points to Verstappen's
+  421 (Red Bull Content Pool; Sky Sports live blog; Pirelli race notes,
+  all 2026-12-06). (Replacement story, verified 2026-12-06 evening; the
+  Gaia item originally here was removed — see Not used.)
 
 ### Ticker — Also today
 - "Senator Chuck Schumer to retire in 2028, NYT reports" — Reuters,
@@ -69,8 +72,26 @@ Horizon day page.
   Kyodo reports" — Reuters, 2026-12-06.
 - "Death toll in Nigeria's Plateau attacks rises to 80, local official,
   youth group say" — Reuters, 2026-12-06.
+- All four ticker items re-verified on 2026-12-06 evening: Schumer
+  (Reuters, 6 Dec 10:09 UTC), MH370 (Reuters, 6 Dec — search resuming
+  on Sunday), BOJ (Reuters, 6 Dec — Kyodo reported Sunday), Nigeria
+  (the rise to 80 was the Sunday figure from the Berom Youth Moulders
+  Association, carried 6 Dec by the Sunday Tribune and Sahara
+  Reporters; Saturday's count was 62).
 
 ## Not used (other days' events, deliberately excluded)
+
+- **Fujian tunnel fire (26 killed)** — originally in the image as the
+  CHINA story; removed on review. The fire broke out late on Friday
+  4 December and the toll of 26 was reported on Saturday 5 December
+  (CCTV/Xinhua via Al Jazeera, CNA, Geo, Straits Times, all 5 December);
+  it was already carried in the 5 December edition. An earlier draft of
+  this file also mis-stated the weekdays (5 December was a Saturday,
+  6 December a Sunday).
+- **Gaia DR4 star map** — originally in the image as the SCIENCE story;
+  removed on review. The data release was on Wednesday 2 December
+  (phys.org, BBC Sky at Night, Moneycontrol); a 6 December day-summary
+  re-listing it does not make it a 6 December event.
 
 - **Nidal Hasan executed by firing squad (Fort Hood)** — the biggest
   US story of the weekend, but the execution happened on Saturday

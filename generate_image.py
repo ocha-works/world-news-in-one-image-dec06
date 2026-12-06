@@ -148,17 +148,18 @@ def build(path):
          "Overnight drone and missile strikes targeted energy sites across "
          "Ukraine as winter closes in, Kyiv said."),
         ("CHINA",
-         "26 killed in Fujian tunnel fire",
-         "A truck caught fire in the Jikeng tunnel and trapped a bus behind "
-         "it. State media reported the toll on Saturday."),
+         "China coast guard expels Japanese fishing boat",
+         "Beijing said its coast guard drove the boat from waters near the "
+         "disputed Senkaku-Diaoyu islands. Tokyo said Chinese vessels had "
+         "entered its waters for a second straight day."),
         ("THE GAMBIA",
          "Barrow seeks third term as polls close",
          "Gambians voted in a presidential election against six rivals. "
          "The count is under way; results are awaited."),
-        ("SCIENCE",
-         "Gaia maps two billion stars",
-         "ESA released half of its 11-year survey: the largest map of the "
-         "Milky Way ever made, with a trove of discoveries."),
+        ("SPORT",
+         "Norris takes F1 title as Verstappen wins finale",
+         "Verstappen won the Abu Dhabi Grand Prix from pole, but Norris's "
+         "third place gave him his first world championship, by two points."),
     ]
     gx0, gy0 = 40, 492
     cw, ch = 462, 124
@@ -180,7 +181,7 @@ def build(path):
     draw_wrapped(d, 40, ty + 40, ticker, font(SANS, 17), 944, (235, 235, 235), leading=22)
 
     # ---- Footer ----
-    d.text((40, 972), "Sources: Reuters, AP, AFP, Xinhua, NHK, ESA  ·  Every story happened, "
+    d.text((40, 972), "Sources: Reuters, AP, AFP, Xinhua, NHK, Kyodo  ·  Every story happened, "
            "or was first reported, on 6 December 2026.",
            font=font(SANS, 14), fill=GREY)
     d.text((40, 996), "world-news-in-one-image-dec06  ·  make.fun news-image-20261206",
